@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Cambridge Grammar for IELTS — Irregular Verbs Quiz (Past & Past Participle)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --surface: #ffffff;
+      --surface-2: #f0f3f8;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --primary: #9e1b32;
+      --primary-soft: rgba(158, 27, 50, 0.09);
+      --accent: #1e3a8a;
+      --accent-soft: rgba(30, 58, 138, 0.09);
+      --success: #15803d;
+      --success-soft: rgba(21, 128, 61, 0.12);
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.07);
+      --radius: 18px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-2: #1c2742;
+      --border: #273554;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --primary: #f43f5e;
+      --primary-soft: rgba(244, 63, 94, 0.14);
+      --accent: #60a5fa;
+      --accent-soft: rgba(96, 165, 250, 0.14);
+      --success: #4ade80;
+      --success-soft: rgba(74, 222, 128, 0.14);
+      --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    body.quiz-active {
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    body.privacy-blur .quiz-card {
+      filter: blur(14px);
+      pointer-events: none;
+    }
+
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 11px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: var(--shadow);
+    }
+
+    .topbar-inner {
+      max-width: 580px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      display: block;
+    }
+
+    .brand-title {
+      font-size: 15.5px;
+      font-weight: 800;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .accent-switch {
+      display: inline-flex;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px;
+    }
+
+    .accent-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .accent-btn.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .icon-btn {
+      width: 31px;
+      height: 31px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 580px;
+      margin: 0 auto;
+      padding: 18px 14px 36px;
+      flex: 1;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .hidden { display: none !important; }
+
+    .hero-box {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .hero-pill {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .hero-box h1 {
+      font-size: 21px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .hero-box p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .text-input, .select-input {
+      width: 100%;
+      padding: 12px 13px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 700;
+      outline: none;
+    }
+
+    .text-input:focus, .select-input:focus {
+      border-color: var(--primary);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .choice-chip {
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-muted);
+      border-radius: 11px;
+      padding: 10px 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .choice-chip.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .btn-primary, .btn-success, .btn-secondary {
+      width: 100%;
+      border: none;
+      border-radius: 13px;
+      padding: 13px 16px;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+
+    .btn-primary:active, .btn-success:active, .btn-secondary:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-success { background: var(--success); color: #fff; }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+
+    .hud-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 7px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .verb-showcase {
+      text-align: center;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 12px;
+      margin-bottom: 16px;
+    }
+
+    .v1-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .v1-word {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 4px 0;
+    }
+
+    .audio-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 4px;
+    }
+
+    .opt-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      text-align: left;
+      padding: 13px 14px;
+      margin-bottom: 9px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--accent);
+    }
+
+    .opt-btn.correct {
+      background: var(--success-soft);
+      border-color: var(--success);
+      color: var(--success);
+    }
+
+    .opt-btn.wrong {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .fb-banner {
+      margin-top: 12px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .result-banner {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      border-radius: 16px;
+      padding: 20px 16px;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .result-score {
+      font-size: 38px;
+      font-weight: 800;
+      margin: 4px 0;
+    }
+
+    .review-list {
+      max-height: 300px;
+      overflow-y: auto;
+      margin-bottom: 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px;
+      background: var(--surface-2);
+    }
+
+    .review-item {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .review-item:last-child { border-bottom: none; }
+
+    .app-footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .app-footer a {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .shield-note {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <span class="brand-badge">Cambridge Grammar for IELTS</span>
+        <span class="brand-title">Past & Past Participle Quiz</span>
+      </div>
+      <div class="controls">
+        <div class="accent-switch">
+          <button class="accent-btn active" id="btn-uk" onclick="setAccent('en-GB')">🇬🇧 UK</button>
+          <button class="accent-btn" id="btn-us" onclick="setAccent('en-US')">🇺🇸 US</button>
+        </div>
+        <button class="icon-btn" id="sfx-btn" onclick="toggleSfx()" title="Sound">🔊</button>
+        <button class="icon-btn" id="theme-btn" onclick="toggleTheme()" title="Theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. SETUP SCREEN -->
+    <section class="card" id="screen-setup">
+      <div class="hero-box">
+        <span class="hero-pill">118 Irregular Verbs</span>
+        <h1>Past Simple & Past Participle</h1>
+        <p>Test V2 (Past) and V3 (Past Participle) forms</p>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="student-name">Student Full Name *</label>
+        <input type="text" id="student-name" class="text-input" placeholder="Enter your full name" />
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Answer Mode</label>
+        <div class="grid-2" id="mode-chips">
+          <div class="choice-chip active" data-val="type" onclick="pickChip('mode-chips', this)">✍️ Type V2 & V3</div>
+          <div class="choice-chip" data-val="mc" onclick="pickChip('mode-chips', this)">☑️ Multiple Choice</div>
+        </div>
+      </div>
+
+      <div class="grid-2 form-group">
+        <div>
+          <label class="form-label" for="q-count">Questions</label>
+          <select id="q-count" class="select-input">
+            <option value="10">10 Verbs</option>
+            <option value="15" selected>15 Verbs</option>
+            <option value="20">20 Verbs</option>
+            <option value="30">30 Verbs</option>
+          </select>
+        </div>
+        <div>
+          <label class="form-label" for="q-timer">Time Limit</label>
+          <select id="q-timer" class="select-input">
+            <option value="0">Untimed</option>
+            <option value="180">3 Minutes</option>
+            <option value="300" selected>5 Minutes</option>
+            <option value="480">8 Minutes</option>
+          </select>
+        </div>
+      </div>
+
+      <button class="btn-primary" onclick="startQuiz()">🚀 Start Quiz</button>
+      <div class="shield-note">🔒 Copy & screenshot protection active during quiz</div>
+    </section>
+
+    <!-- 2. ACTIVE QUIZ SCREEN -->
+    <section class="card quiz-card hidden" id="screen-quiz">
+      <div class="hud-top">
+        <span id="hud-qnum">1 / 15</span>
+        <span id="hud-student" style="color:var(--primary);"></span>
+        <span id="hud-timer">⏱️ 05:00</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+
+      <div id="question-mount"></div>
+      <div id="feedback-mount"></div>
+
+      <button class="btn-primary hidden" id="next-btn" style="margin-top:14px;" onclick="nextQuestion()">Next ➡️</button>
+    </section>
+
+    <!-- 3. RESULT SCREEN -->
+    <section class="card hidden" id="screen-result">
+      <div class="result-banner">
+        <div style="font-size:11.5px;font-weight:700;opacity:0.9;">QUIZ RESULT</div>
+        <div id="res-name" style="font-size:18px;font-weight:800;margin-top:2px;"></div>
+        <div class="result-score" id="res-score">0 / 15</div>
+        <div id="res-pct" style="font-size:14px;font-weight:700;">0% Accuracy</div>
+        <div id="res-meta" style="font-size:11px;opacity:0.85;margin-top:6px;"></div>
+      </div>
+
+      <div style="font-size:12.5px;font-weight:800;margin-bottom:6px;">📋 Review (Base → Past → Past Participle)</div>
+      <div class="review-list" id="review-list"></div>
+
+      <button class="btn-success" style="margin-bottom:9px;" onclick="shareOnTelegram()">📤 Share Result on Telegram</button>
+      <button class="btn-secondary" onclick="resetQuiz()">🔁 Try Again</button>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div>Made with ❤ by <strong>Teacher Hassani-Nejad</strong></div>
+    <div style="margin-top:4px;">
+      Telegram: <a href="https://t.me/MohammadJavadH" target="_blank" rel="noopener">@MohammadJavadH</a>
+    </div>
+  </footer>
+
+<script>
+const VERBS = [
+  { v1:"be", v2:"was / were", v3:"been", ipa:["/biː/","/wɒz, wɜː/","/biːn/"], ipaUS:["/bi/","/wʌz, wɜr/","/bɪn/"], pat:"ABC", t1:true, en:"to exist, occur, or have a specified quality", fa:"بودن، وجود داشتن", s1:"Many candidates aim to <b>be</b> fluent before taking the IELTS exam.", s2:"There <b>was</b> a significant rise in urban population in 2020.", s3:"Renewable energy has <b>been</b> a major focus of global policy.", colloc:"be aware of • be likely to • be attributed to" },
+  { v1:"beat", v2:"beat", v3:"beaten", ipa:["/biːt/","/biːt/","/ˈbiːtən/"], ipaUS:["/bit/","/bit/","/ˈbitən/"], pat:"AAB", t1:false, en:"to defeat someone or strike repeatedly", fa:"شکست دادن، زدن", s1:"Local manufacturers struggle to <b>beat</b> international competitors on price.", s2:"The national team <b>beat</b> all expectations in the tournament.", s3:"The previous record has not been <b>beaten</b> since 2015.", colloc:"beat competition • beat a record" },
+  { v1:"become", v2:"became", v3:"become", ipa:["/bɪˈkʌm/","/bɪˈkeɪm/","/bɪˈkʌm/"], ipaUS:["/bɪˈkʌm/","/bɪˈkeɪm/","/bɪˈkʌm/"], pat:"ABA", t1:true, en:"to begin to be or develop into something", fa:"شدن، تبدیل شدن", s1:"Electric vehicles are expected to <b>become</b> mainstream within a decade.", s2:"Online education <b>became</b> essential during the global lockdown.", s3:"Air pollution has <b>become</b> a pressing issue in megacities.", colloc:"become apparent • become increasingly common", derived:"overcome, come" },
+  { v1:"begin", v2:"began", v3:"begun", ipa:["/bɪˈɡɪn/","/bɪˈɡæn/","/bɪˈɡʌn/"], ipaUS:["/bɪˈɡɪn/","/bɪˈɡæn/","/bɪˈɡʌn/"], pat:"ABC", t1:true, en:"to start happening or doing something", fa:"شروع کردن، آغاز شدن", s1:"The manufacturing process can <b>begin</b> once raw clay is excavated.", s2:"Sales of printed newspapers <b>began</b> to decline sharply in 2008.", s3:"Governments have <b>begun</b> investing heavily in solar infrastructure.", colloc:"begin to decline • begin a trend" },
+  { v1:"bend", v2:"bent", v3:"bent", ipa:["/bend/","/bent/","/bent/"], ipaUS:["/bɛnd/","/bɛnt/","/bɛnt/"], pat:"ABB", t1:true, en:"to shape or force something straight into a curve", fa:"خم کردن، خم شدن", s1:"Workers heat the metal pipes so they can <b>bend</b> easily.", s2:"The strong coastal winds <b>bent</b> the young trees.", s3:"In the next stage, the heated glass sheets are <b>bent</b> into moulds.", colloc:"bend into shape • bend the rules" },
+  { v1:"bet", v2:"bet", v3:"bet", ipa:["/bet/","/bet/","/bet/"], ipaUS:["/bɛt/","/bɛt/","/bɛt/"], pat:"AAA", t1:false, en:"to risk money on the result of an event", fa:"شرط بستن", s1:"Few economists would <b>bet</b> against the growth of artificial intelligence.", s2:"He <b>bet</b> his entire savings on a risky startup.", s3:"Millions of dollars have been <b>bet</b> on the championship.", colloc:"bet on • safe bet" },
+  { v1:"bite", v2:"bit", v3:"bitten", ipa:["/baɪt/","/bɪt/","/ˈbɪtən/"], ipaUS:["/baɪt/","/bɪt/","/ˈbɪtən/"], pat:"ABC", t1:false, en:"to use teeth to cut into something", fa:"غاز گرفتن، نیش زدن", s1:"Mosquitoes usually <b>bite</b> at dusk in tropical regions.", s2:"The stray dog <b>bit</b> the cyclist on the leg.", s3:"Several hikers were <b>bitten</b> by insects near the river.", colloc:"bite into • frostbitten" },
+  { v1:"bleed", v2:"bled", v3:"bled", ipa:["/bliːd/","/bled/","/bled/"], ipaUS:["/blid/","/blɛd/","/blɛd/"], pat:"ABB", t1:false, en:"to lose blood from the body", fa:"خونریزی کردن", s1:"A deep wound will <b>bleed</b> heavily without immediate pressure.", s2:"His knee <b>bled</b> after he fell on the running track.", s3:"The patient had <b>bled</b> considerably before reaching the clinic.", colloc:"bleed heavily • bleed dry" },
+  { v1:"blow", v2:"blew", v3:"blown", ipa:["/bləʊ/","/bluː/","/bləʊn/"], ipaUS:["/bloʊ/","/blu/","/bloʊn/"], pat:"ABC", t1:true, en:"to move air or be moved by wind", fa:"وزیدن، فوت کردن", s1:"Strong winds <b>blow</b> across the plains throughout winter.", s2:"The hurricane <b>blew</b> roofs off dozens of coastal houses.", s3:"Hot air is <b>blown</b> through the chamber to dry the beans.", colloc:"blow away • blow over" },
+  { v1:"break", v2:"broke", v3:"broken", ipa:["/breɪk/","/brəʊk/","/ˈbrəʊkən/"], ipaUS:["/breɪk/","/broʊk/","/ˈbroʊkən/"], pat:"ABC", t1:true, en:"to separate into pieces or stop working", fa:"شکستن، خراب شدن", s1:"Strict penalties deter drivers from attempting to <b>break</b> the law.", s2:"The machinery <b>broke</b> down twice during peak production.", s3:"The glass bottles are <b>broken</b> into small fragments before melting.", colloc:"break down • break the law • break a record" },
+  { v1:"bring", v2:"brought", v3:"brought", ipa:["/brɪŋ/","/brɔːt/","/brɔːt/"], ipaUS:["/brɪŋ/","/brɔt/","/brɔt/"], pat:"ABB", t1:true, en:"to take or carry someone or something to a place", fa:"آوردن، به همراه آوردن", s1:"Technological innovation can <b>bring</b> substantial economic benefits.", s2:"The new railway line <b>brought</b> prosperity to remote towns.", s3:"Rapid urbanization has <b>brought</b> about major lifestyle changes.", colloc:"bring about change • bring benefits" },
+  { v1:"build", v2:"built", v3:"built", ipa:["/bɪld/","/bɪlt/","/bɪlt/"], ipaUS:["/bɪld/","/bɪlt/","/bɪlt/"], pat:"ABB", t1:true, en:"to construct something by putting parts together", fa:"ساختن، بنا کردن", s1:"The council plans to <b>build</b> affordable housing near the station.", s2:"Engineers <b>built</b> a dam across the valley in 1995.", s3:"A new sports complex was <b>built</b> on the former industrial site.", colloc:"build infrastructure • build confidence", derived:"rebuild" },
+  { v1:"burn", v2:"burnt / burned", v3:"burnt / burned", ipa:["/bɜːn/","/bɜːnt/","/bɜːnt/"], ipaUS:["/bɜrn/","/bɜrnd/","/bɜrnd/"], pat:"ABB", dual:true, t1:true, en:"to be on fire or destroy/heat with fire", fa:"سوزاندن، سوختن", s1:"Fossil fuel power plants <b>burn</b> coal to generate electricity.", s2:"The forest fire <b>burnt</b> thousands of hectares of woodland.", s3:"Waste material is <b>burned</b> in a furnace at high temperatures.", colloc:"burn fossil fuels • burn calories" },
+  { v1:"burst", v2:"burst", v3:"burst", ipa:["/bɜːst/","/bɜːst/","/bɜːst/"], ipaUS:["/bɜrst/","/bɜrst/","/bɜrst/"], pat:"AAA", t1:false, en:"to break open suddenly because of internal pressure", fa:"ترکیدن، منفجر شدن", s1:"Old water pipes often <b>burst</b> during freezing weather.", s2:"The river <b>burst</b> its banks after three days of torrential rain.", s3:"Several underground mains had <b>burst</b> due to high pressure.", colloc:"burst its banks • burst into tears" },
+  { v1:"buy", v2:"bought", v3:"bought", ipa:["/baɪ/","/bɔːt/","/bɔːt/"], ipaUS:["/baɪ/","/bɔt/","/bɔt/"], pat:"ABB", t1:true, en:"to obtain something by paying money", fa:"خریدن", s1:"Consumers increasingly prefer to <b>buy</b> organic produce online.", s2:"Households <b>bought</b> fewer luxury goods during the recession.", s3:"Most tickets are now <b>bought</b> via mobile applications.", colloc:"buy in bulk • buying habits" },
+  { v1:"catch", v2:"caught", v3:"caught", ipa:["/kætʃ/","/kɔːt/","/kɔːt/"], ipaUS:["/kætʃ/","/kɔt/","/kɔt/"], pat:"ABB", t1:false, en:"to capture, grab, or contract an illness", fa:"گرفتن، شکار کردن", s1:"Commuters take the early train to <b>catch</b> connecting flights.", s2:"Local fishermen <b>caught</b> significantly fewer fish last season.", s3:"Strict regulations ensure fewer juvenile fish are <b>caught</b>.", colloc:"catch up with • catch attention" },
+  { v1:"choose", v2:"chose", v3:"chosen", ipa:["/tʃuːz/","/tʃəʊz/","/ˈtʃəʊzən/"], ipaUS:["/tʃuz/","/tʃoʊz/","/ˈtʃoʊzən/"], pat:"ABC", t1:true, en:"to decide which thing or person you want", fa:"انتخاب کردن", s1:"Students can <b>choose</b> between vocational training and university.", s2:"Only 12% of respondents <b>chose</b> public transport as their main option.", s3:"The site was <b>chosen</b> because of its proximity to the motorway.", colloc:"choose carefully • widely chosen" },
+  { v1:"come", v2:"came", v3:"come", ipa:["/kʌm/","/keɪm/","/kʌm/"], ipaUS:["/kʌm/","/keɪm/","/kʌm/"], pat:"ABA", t1:true, en:"to move toward or arrive at a place", fa:"آمدن", s1:"Tourists <b>come</b> to the island primarily during the summer months.", s2:"The majority of international visitors <b>came</b> from Europe.", s3:"New evidence has <b>come</b> to light regarding climate patterns.", colloc:"come to light • come to a conclusion", derived:"become, overcome" },
+  { v1:"cost", v2:"cost", v3:"cost", ipa:["/kɒst/","/kɒst/","/kɒst/"], ipaUS:["/kɔst/","/kɔst/","/kɔst/"], pat:"AAA", t1:true, en:"to require a certain amount of money", fa:"هزینه داشتن، قیمت داشتن", s1:"Upgrading the rail network will <b>cost</b> billions of dollars.", s2:"A single-family home <b>cost</b> roughly $200,000 in 2010.", s3:"Traffic congestion has <b>cost</b> the economy millions in lost productivity.", colloc:"cost a fortune • at all costs" },
+  { v1:"creep", v2:"crept", v3:"crept", ipa:["/kriːp/","/krept/","/krept/"], ipaUS:["/krip/","/krɛpt/","/krɛpt/"], pat:"ABB", t1:true, en:"to move slowly, quietly, or gradually increase", fa:"خزیدن، به آرامی افزایش یافتن", s1:"Inflation can <b>creep</b> upward if interest rates remain too low.", s2:"Unemployment rates <b>crept</b> up steadily over the five-year period.", s3:"Suburban sprawl has <b>crept</b> into protected agricultural land.", colloc:"creep up • creep into" },
+  { v1:"cut", v2:"cut", v3:"cut", ipa:["/kʌt/","/kʌt/","/kʌt/"], ipaUS:["/kʌt/","/kʌt/","/kʌt/"], pat:"AAA", t1:true, en:"to divide, shorten, or reduce with a sharp tool", fa:"بریدن، کاهش دادن", s1:"Companies often <b>cut</b> operational costs by automating routine tasks.", s2:"The government <b>cut</b> funding for arts programmes in 2018.", s3:"Freshly harvested logs are <b>cut</b> into thin planks at the sawmill.", colloc:"cut emissions • cut costs" },
+  { v1:"deal", v2:"dealt", v3:"dealt", ipa:["/diːl/","/delt/","/delt/"], ipaUS:["/dil/","/dɛlt/","/dɛlt/"], pat:"ABB", t1:false, en:"to handle a problem or distribute", fa:"رسیدگی کردن، معامله کردن", s1:"Policymakers must <b>deal</b> with housing shortages urgently.", s2:"The committee <b>dealt</b> effectively with the environmental crisis.", s3:"Waste disposal issues have been <b>dealt</b> with through recycling schemes.", colloc:"deal with an issue • a great deal of" },
+  { v1:"dig", v2:"dug", v3:"dug", ipa:["/dɪɡ/","/dʌɡ/","/dʌɡ/"], ipaUS:["/dɪɡ/","/dʌɡ/","/dʌɡ/"], pat:"ABB", t1:true, en:"to break up and move earth or sand", fa:"حفر کردن، کندن", s1:"Miners <b>dig</b> deep tunnels to extract valuable minerals.", s2:"Archaeologists <b>dug</b> carefully around the ancient foundations.", s3:"First, clay is <b>dug</b> from the ground using a mechanical digger.", colloc:"dig up • dig a trench" },
+  { v1:"do", v2:"did", v3:"done", ipa:["/duː/","/dɪd/","/dʌn/"], ipaUS:["/du/","/dɪd/","/dʌn/"], pat:"ABC", t1:true, en:"to perform an action or task", fa:"انجام دادن", s1:"Individuals can <b>do</b> a great deal to reduce household waste.", s2:"Men <b>did</b> considerably less housework than women in 1985.", s3:"Extensive research has been <b>done</b> on sleep deprivation.", colloc:"do research • do harm • do well" },
+  { v1:"draw", v2:"drew", v3:"drawn", ipa:["/drɔː/","/druː/","/drɔːn/"], ipaUS:["/drɔ/","/dru/","/drɔn/"], pat:"ABC", t1:false, en:"to make a picture, pull, or reach a conclusion", fa:"کشیدن، ترسیم کردن، نتیجه‌گیری کردن", s1:"Researchers <b>draw</b> conclusions from longitudinal survey data.", s2:"The exhibition <b>drew</b> over fifty thousand visitors in its first month.", s3:"Several key comparisons can be <b>drawn</b> between the two charts.", colloc:"draw a conclusion • draw attention to", derived:"withdraw" },
+  { v1:"dream", v2:"dreamt / dreamed", v3:"dreamt / dreamed", ipa:["/driːm/","/dremt/","/dremt/"], ipaUS:["/drim/","/drimd/","/drimd/"], pat:"ABB", dual:true, t1:false, en:"to experience images during sleep or hope for something", fa:"خواب دیدن، رویا پردازی کردن", s1:"Many young graduates <b>dream</b> of launching their own businesses.", s2:"She <b>dreamt</b> of studying abroad throughout high school.", s3:"Few people could have <b>dreamed</b> of modern smartphone capabilities.", colloc:"dream of • beyond one's wildest dreams" },
+  { v1:"drink", v2:"drank", v3:"drunk", ipa:["/drɪŋk/","/dræŋk/","/drʌŋk/"], ipaUS:["/drɪŋk/","/dræŋk/","/drʌŋk/"], pat:"ABC", t1:true, en:"to take liquid into the body", fa:"نوشیدن", s1:"Nutritionists advise people to <b>drink</b> two litres of water daily.", s2:"British consumers <b>drank</b> more coffee than tea by 2015.", s3:"Bottled water is widely <b>drunk</b> in regions with poor tap quality.", colloc:"drinking water • drink heavily" },
+  { v1:"drive", v2:"drove", v3:"driven", ipa:["/draɪv/","/drəʊv/","/ˈdrɪvən/"], ipaUS:["/draɪv/","/droʊv/","/ˈdrɪvən/"], pat:"ABC", t1:true, en:"to operate a vehicle or motivate change", fa:"رانندگی کردن، سوق دادن", s1:"Congestion charges discourage commuters from choosing to <b>drive</b>.", s2:"Over 70% of suburban residents <b>drove</b> to work alone.", s3:"Technological progress is largely <b>driven</b> by market demand.", colloc:"driven by demand • drive innovation" },
+  { v1:"eat", v2:"ate", v3:"eaten", ipa:["/iːt/","/et, eɪt/","/ˈiːtən/"], ipaUS:["/it/","/eɪt/","/ˈitən/"], pat:"ABC", t1:true, en:"to put food into the mouth and swallow it", fa:"خوردن", s1:"Public health campaigns encourage citizens to <b>eat</b> balanced meals.", s2:"Families <b>ate</b> fast food twice as often in 2010 as in 1990.", s3:"Processed foods are <b>eaten</b> in excessive quantities worldwide.", colloc:"eating habits • eat out" },
+  { v1:"fall", v2:"fell", v3:"fallen", ipa:["/fɔːl/","/fel/","/ˈfɔːlən/"], ipaUS:["/fɔl/","/fɛl/","/ˈfɔlən/"], pat:"ABC", t1:true, trap:"Confusable: 'fall – fell – fallen' (intransitive: prices fell) vs. regular 'fell – felled – felled' (transitive: cut down trees).", en:"to drop downward or decrease in amount", fa:"افتادن، کاهش یافتن", s1:"Birth rates tend to <b>fall</b> as female education levels rise.", s2:"The unemployment rate <b>fell</b> dramatically from 9% to 4%.", s3:"Coal consumption has <b>fallen</b> steadily over the past decade.", colloc:"fall dramatically • fall behind • fall into decline" },
+  { v1:"feed", v2:"fed", v3:"fed", ipa:["/fiːd/","/fed/","/fed/"], ipaUS:["/fid/","/fɛd/","/fɛd/"], pat:"ABB", t1:true, en:"to give food to or supply material into a machine", fa:"غذا دادن، تغذیه کردن (دستگاه)", s1:"Sustainable farming aims to <b>feed</b> a growing global population.", s2:"Farmers <b>fed</b> the livestock organic grain during winter.", s3:"The crushed raw materials are <b>fed</b> into a rotating kiln.", colloc:"feed into • feed the population" },
+  { v1:"feel", v2:"felt", v3:"felt", ipa:["/fiːl/","/felt/","/felt/"], ipaUS:["/fil/","/fɛlt/","/fɛlt/"], pat:"ABB", t1:false, en:"to experience an emotion or physical sensation", fa:"احساس کردن", s1:"Many remote workers <b>feel</b> isolated without daily office interaction.", s2:"Over half of the surveyed employees <b>felt</b> underpaid.", s3:"The economic impact of the policy was <b>felt</b> across all sectors.", colloc:"feel strongly • make oneself felt" },
+  { v1:"fight", v2:"fought", v3:"fought", ipa:["/faɪt/","/fɔːt/","/fɔːt/"], ipaUS:["/faɪt/","/fɔt/","/fɔt/"], pat:"ABB", t1:false, en:"to struggle against or take part in battle", fa:"جنگیدن، مبارزه کردن", s1:"Charities work tirelessly to <b>fight</b> poverty in developing nations.", s2:"Local residents <b>fought</b> against the construction of the airport.", s3:"A long legal battle was <b>fought</b> over copyright protections.", colloc:"fight against • fight disease" },
+  { v1:"find", v2:"found", v3:"found", ipa:["/faɪnd/","/faʊnd/","/faʊnd/"], ipaUS:["/faɪnd/","/faʊnd/","/faʊnd/"], pat:"ABB", t1:false, trap:"Do not confuse 'find – found – found' (discover) with regular 'found – founded – founded' (establish an organization).", en:"to discover or locate something", fa:"پیدا کردن، یافتن", s1:"Scientists hope to <b>find</b> a cure for neurodegenerative diseases.", s2:"The study <b>found</b> a strong correlation between exercise and mood.", s3:"Traces of microplastics have been <b>found</b> in deep ocean trenches.", colloc:"find evidence • find a solution" },
+  { v1:"fly", v2:"flew", v3:"flown", ipa:["/flaɪ/","/fluː/","/fləʊn/"], ipaUS:["/flaɪ/","/flu/","/floʊn/"], pat:"ABC", t1:true, en:"to travel through the air", fa:"پرواز کردن", s1:"Budget airlines have made it cheaper to <b>fly</b> internationally.", s2:"Passenger numbers <b>flew</b> past pre-pandemic records in 2024.", s3:"Fresh produce is often <b>flown</b> across continents overnight.", colloc:"fly directly • time flies" },
+  { v1:"forbid", v2:"forbade", v3:"forbidden", ipa:["/fəˈbɪd/","/fəˈbæd, fəˈbeɪd/","/fəˈbɪdən/"], ipaUS:["/fərˈbɪd/","/fərˈbæd, fərˈbeɪd/","/fərˈbɪdən/"], pat:"ABC", t1:false, en:"to officially prohibit or not allow something", fa:"ممنوع کردن", s1:"Strict regulations <b>forbid</b> factories from dumping toxic waste.", s2:"The new legislation <b>forbade</b> smoking in all indoor public spaces.", s3:"Entry to the protected wildlife reserve is strictly <b>forbidden</b>.", colloc:"strictly forbidden • forbid access" },
+  { v1:"forget", v2:"forgot", v3:"forgotten", ipa:["/fəˈɡet/","/fəˈɡɒt/","/fəˈɡɒtən/"], ipaUS:["/fərˈɡɛt/","/fərˈɡɑt/","/fərˈɡɑtən/"], pat:"ABC", t1:false, en:"to fail to remember", fa:"فراموش کردن", s1:"Busy professionals often <b>forget</b> to maintain a work-life balance.", s2:"Many participants <b>forgot</b> the password within twenty-four hours.", s3:"Traditional craftsmanship has largely been <b>forgotten</b> in modern cities.", colloc:"easily forgotten • forget to mention" },
+  { v1:"forgive", v2:"forgave", v3:"forgiven", ipa:["/fəˈɡɪv/","/fəˈɡeɪv/","/fəˈɡɪvən/"], ipaUS:["/fərˈɡɪv/","/fərˈɡeɪv/","/fərˈɡɪvən/"], pat:"ABC", t1:false, en:"to stop feeling angry toward someone for an offence", fa:"بخشیدن، عفو کردن", s1:"Customers rarely <b>forgive</b> brands that compromise data privacy.", s2:"The public eventually <b>forgave</b> the company after its apology.", s3:"Minor grammatical slips are usually <b>forgiven</b> if meaning is clear.", colloc:"forgive a debt • easily forgiven" },
+  { v1:"freeze", v2:"froze", v3:"frozen", ipa:["/friːz/","/frəʊz/","/ˈfrəʊzən/"], ipaUS:["/friz/","/froʊz/","/ˈfroʊzən/"], pat:"ABC", t1:true, en:"to turn into ice or become completely still", fa:"یخ زدن، منجمد کردن", s1:"Water begins to <b>freeze</b> when temperatures drop below zero.", s2:"The government <b>froze</b> public sector wages for two years.", s3:"The harvested berries are washed and immediately <b>frozen</b>.", colloc:"freeze assets • frozen food" },
+  { v1:"get", v2:"got", v3:"got / gotten", ipa:["/ɡet/","/ɡɒt/","/ɡɒt/"], ipaUS:["/ɡɛt/","/ɡɑt/","/ˈɡɑtən/"], pat:"ABB", dual:true, t1:false, trap:"UK uses 'got' for V3; US uses 'gotten' for acquiring/becoming ('has gotten worse') and 'got' for possession.", en:"to obtain, receive, or become", fa:"گرفتن، به دست آوردن، شدن", s1:"Graduates find it harder to <b>get</b> permanent contracts today.", s2:"Older respondents <b>got</b> most of their news from television.", s3:"Traffic congestion has <b>gotten</b> noticeably worse in suburban areas.", colloc:"get access to • get involved" },
+  { v1:"give", v2:"gave", v3:"given", ipa:["/ɡɪv/","/ɡeɪv/","/ˈɡɪvən/"], ipaUS:["/ɡɪv/","/ɡeɪv/","/ˈɡɪvən/"], pat:"ABC", t1:true, en:"to provide or hand something to someone", fa:"دادن، ارائه کردن", s1:"Subsidies <b>give</b> renewable firms a competitive edge.", s2:"The speaker <b>gave</b> a compelling lecture on marine conservation.", s3:"Equal weighting is <b>given</b> to all four IELTS modules.", colloc:"give rise to • give priority to", derived:"forgive" },
+  { v1:"go", v2:"went", v3:"gone", ipa:["/ɡəʊ/","/went/","/ɡɒn/"], ipaUS:["/ɡoʊ/","/wɛnt/","/ɡɔn/"], pat:"ABC", t1:true, en:"to move, travel, or proceed", fa:"رفتن", s1:"More school leavers now <b>go</b> directly into higher education.", s2:"Expenditure on healthcare <b>went</b> up by 14% last year.", s3:"The cost of living has <b>gone</b> up faster than average wages.", colloc:"go through • go up/down", derived:"undergo" },
+  { v1:"grow", v2:"grew", v3:"grown", ipa:["/ɡrəʊ/","/ɡruː/","/ɡrəʊn/"], ipaUS:["/ɡroʊ/","/ɡru/","/ɡroʊn/"], pat:"ABC", t1:true, en:"to increase in size, number, or develop", fa:"رشد کردن، افزایش یافتن", s1:"Demand for skilled healthcare workers continues to <b>grow</b>.", s2:"The city's population <b>grew</b> threefold between 1980 and 2020.", s3:"Coffee beans are primarily <b>grown</b> in tropical highland climates.", colloc:"grow rapidly • grow steadily" },
+  { v1:"hang", v2:"hung", v3:"hung", ipa:["/hæŋ/","/hʌŋ/","/hʌŋ/"], ipaUS:["/hæŋ/","/hʌŋ/","/hʌŋ/"], pat:"ABB", t1:false, trap:"Use 'hung' for objects/pictures; 'hanged' is only used for capital punishment.", en:"to suspend something from above", fa:"آویزان کردن", s1:"Museums carefully <b>hang</b> paintings away from direct sunlight.", s2:"Large banners <b>hung</b> across the main boulevard during the festival.", s3:"The cured tobacco leaves are <b>hung</b> in ventilated barns to dry.", colloc:"hang in the balance • hang on" },
+  { v1:"have", v2:"had", v3:"had", ipa:["/hæv/","/hæd/","/hæd/"], ipaUS:["/hæv/","/hæd/","/hæd/"], pat:"ABB", t1:true, en:"to possess, own, or experience", fa:"داشتن", s1:"Modern smartphones <b>have</b> more computing power than early computers.", s2:"In 1990, only 15% of households <b>had</b> access to a personal computer.", s3:"Climate change has <b>had</b> a devastating effect on coral reefs.", colloc:"have an impact on • have access to" },
+  { v1:"hear", v2:"heard", v3:"heard", ipa:["/hɪə/","/hɜːd/","/hɜːd/"], ipaUS:["/hɪr/","/hɜrd/","/hɜrd/"], pat:"ABB", t1:false, en:"to perceive sound with the ears", fa:"شنیدن", s1:"Candidates will <b>hear</b> each recording in the Listening test only once.", s2:"Residents <b>heard</b> loud construction noise throughout the night.", s3:"Witnesses were <b>heard</b> by the inquiry panel last week.", colloc:"hear from • make oneself heard" },
+  { v1:"hide", v2:"hid", v3:"hidden", ipa:["/haɪd/","/hɪd/","/ˈhɪdən/"], ipaUS:["/haɪd/","/hɪd/","/ˈhɪdən/"], pat:"ABC", t1:false, en:"to put something out of sight or conceal", fa:"پنهان کردن، مخفی شدن", s1:"Some corporations attempt to <b>hide</b> profits in offshore accounts.", s2:"The dense fog <b>hid</b> the mountain peaks from view.", s3:"Hidden costs are often <b>hidden</b> in the fine print of contracts.", colloc:"hidden costs • hide behind" },
+  { v1:"hit", v2:"hit", v3:"hit", ipa:["/hɪt/","/hɪt/","/hɪt/"], ipaUS:["/hɪt/","/hɪt/","/hɪt/"], pat:"AAA", t1:true, en:"to strike forcefully or reach a specific level", fa:"زدن، برخورد کردن، به سطحی رسیدن", s1:"Inflation is projected to <b>hit</b> a ten-year high next quarter.", s2:"The economic downturn <b>hit</b> small retailers particularly hard.", s3:"Exports <b>hit</b> a peak of $45 billion before declining slightly.", colloc:"hit a peak • hit a low • hard hit" },
+  { v1:"hold", v2:"held", v3:"held", ipa:["/həʊld/","/held/","/held/"], ipaUS:["/hoʊld/","/hɛld/","/hɛld/"], pat:"ABB", t1:false, en:"to grasp, contain, or organize an event", fa:"نگه داشتن، برگزار کردن", s1:"Batteries cannot yet <b>hold</b> enough charge for long-haul flights.", s2:"Tokyo <b>held</b> the Summer Olympic Games in 2021.", s3:"The annual conference is <b>held</b> in Geneva every autumn.", colloc:"hold a conference • hold true", derived:"withhold, uphold" },
+  { v1:"hurt", v2:"hurt", v3:"hurt", ipa:["/hɜːt/","/hɜːt/","/hɜːt/"], ipaUS:["/hɜrt/","/hɜrt/","/hɜrt/"], pat:"AAA", t1:false, en:"to cause physical pain or harm", fa:"آسیب رساندن، صدمه زدن", s1:"High tariffs can <b>hurt</b> domestic consumers by raising prices.", s2:"The decline in tourism severely <b>hurt</b> the local economy.", s3:"Several passengers were <b>hurt</b> in the minor collision.", colloc:"hurt the economy • badly hurt" },
+  { v1:"keep", v2:"kept", v3:"kept", ipa:["/kiːp/","/kept/","/kept/"], ipaUS:["/kip/","/kɛpt/","/kɛpt/"], pat:"ABB", t1:true, en:"to retain, maintain, or continue", fa:"نگه داشتن، حفظ کردن", s1:"Refrigeration helps <b>keep</b> perishable goods fresh during transit.", s2:"The central bank <b>kept</b> interest rates unchanged at 3%.", s3:"Detailed records are <b>kept</b> at every stage of quality control.", colloc:"keep pace with • keep track of" },
+  { v1:"kneel", v2:"knelt / kneeled", v3:"knelt / kneeled", ipa:["/niːl/","/nelt/","/nelt/"], ipaUS:["/nil/","/nɛlt/","/nɛlt/"], pat:"ABB", dual:true, t1:false, en:"to go down onto one or both knees", fa:"زانو زدن", s1:"Gardeners often <b>kneel</b> on foam pads while planting.", s2:"The photographer <b>knelt</b> down to capture the child at eye level.", s3:"Volunteers had <b>knelt</b> on the wet ground for hours.", colloc:"kneel down" },
+  { v1:"know", v2:"knew", v3:"known", ipa:["/nəʊ/","/njuː/","/nəʊn/"], ipaUS:["/noʊ/","/nu/","/noʊn/"], pat:"ABC", t1:false, en:"to have knowledge or be familiar with", fa:"دانستن، شناختن", s1:"Scientists still do not <b>know</b> the exact cause of the phenomenon.", s2:"Few consumers <b>knew</b> about the environmental cost of fast fashion.", s3:"This region is widely <b>known</b> for its sustainable forestry.", colloc:"widely known • well known for" },
+  { v1:"lay", v2:"laid", v3:"laid", ipa:["/leɪ/","/leɪd/","/leɪd/"], ipaUS:["/leɪ/","/leɪd/","/leɪd/"], pat:"ABB", t1:true, trap:"Transitive verb (takes an object): 'lay – laid – laid' (lay pipes / lay the groundwork). Compare with intransitive 'lie – lay – lain'.", en:"to put something down carefully or place in position", fa:"قرار دادن، پهن کردن، تخم گذاشتن", s1:"Contractors must <b>lay</b> underground cables before paving the road.", s2:"The new trade agreement <b>laid</b> the foundations for bilateral growth.", s3:"Concrete pipes are <b>laid</b> in trenches two metres deep.", colloc:"lay the foundations • lay emphasis on" },
+  { v1:"lead", v2:"led", v3:"led", ipa:["/liːd/","/led/","/led/"], ipaUS:["/lid/","/lɛd/","/lɛd/"], pat:"ABB", t1:true, trap:"Spelling trap: Past simple and past participle are spelled 'led' (never 'lead', which is the metal /led/).", en:"to guide, direct, or result in something", fa:"رهبری کردن، منجر شدن به", s1:"Sedentary lifestyles often <b>lead</b> to chronic health problems.", s2:"Increased investment <b>led</b> to a surge in renewable capacity.", s3:"Poor urban planning has <b>led</b> to severe traffic bottlenecks.", colloc:"lead to • play a leading role" },
+  { v1:"lean", v2:"leant / leaned", v3:"leant / leaned", ipa:["/liːn/","/lent/","/lent/"], ipaUS:["/lin/","/lind/","/lind/"], pat:"ABB", dual:true, t1:false, en:"to incline or rest against something", fa:"تکیه دادن، متمایل شدن", s1:"Voters tend to <b>lean</b> toward candidates promising economic stability.", s2:"The old wooden fence <b>leant</b> dangerously after the storm.", s3:"Public opinion has <b>leaned</b> heavily in favour of green policies.", colloc:"lean toward • lean on" },
+  { v1:"learn", v2:"learnt / learned", v3:"learnt / learned", ipa:["/lɜːn/","/lɜːnt/","/lɜːnt/"], ipaUS:["/lɜrn/","/lɜrnd/","/lɜrnd/"], pat:"ABB", dual:true, t1:false, en:"to acquire knowledge or a skill", fa:"یاد گرفتن، آموختن", s1:"Children generally <b>learn</b> second languages faster than adults.", s2:"Students <b>learnt</b> practical coding skills during the workshop.", s3:"Valuable lessons have been <b>learned</b> from previous pandemics.", colloc:"learn by heart • lessons learned" },
+  { v1:"leave", v2:"left", v3:"left", ipa:["/liːv/","/left/","/left/"], ipaUS:["/liv/","/lɛft/","/lɛft/"], pat:"ABB", t1:true, en:"to go away from or allow to remain", fa:"ترک کردن، باقی گذاشتن", s1:"Many young adults <b>leave</b> rural villages in search of employment.", s2:"Over 30% of students <b>left</b> university without completing a degree.", s3:"The mixture is <b>left</b> to cool for twenty-four hours.", colloc:"leave behind • leave room for" },
+  { v1:"lend", v2:"lent", v3:"lent", ipa:["/lend/","/lent/","/lent/"], ipaUS:["/lɛnd/","/lɛnt/","/lɛnt/"], pat:"ABB", t1:false, en:"to give something temporarily to someone", fa:"قرض دادن", s1:"Commercial banks <b>lend</b> money to small businesses at fixed rates.", s2:"The museum <b>lent</b> several rare artefacts to galleries abroad.", s3:"Financial support was <b>lent</b> to struggling agricultural cooperatives.", colloc:"lend support • lend money" },
+  { v1:"let", v2:"let", v3:"let", ipa:["/let/","/let/","/let/"], ipaUS:["/lɛt/","/lɛt/","/lɛt/"], pat:"AAA", t1:false, en:"to allow or permit", fa:"اجازه دادن، گذاشتن", s1:"Flexible schedules <b>let</b> parents balance childcare and employment.", s2:"Authorities <b>let</b> the pilot project run for six months.", s3:"Steam is <b>let</b> out through a pressure valve at the top.", colloc:"let alone • let down" },
+  { v1:"lie", v2:"lay", v3:"lain", ipa:["/laɪ/","/leɪ/","/leɪn/"], ipaUS:["/laɪ/","/leɪ/","/leɪn/"], pat:"ABC", t1:false, trap:"Intransitive verb (NO direct object): 'lie – lay – lain' (be situated / recline). Note: 'lie' (tell an untruth) is regular: 'lie – lied – lied'.", en:"to be in a flat position or be located/situated", fa:"دراز کشیدن، قرار گرفتن (جغرافیایی)", s1:"The root cause of the problem appears to <b>lie</b> in underfunding.", s2:"The ancient ruins <b>lay</b> undiscovered beneath the jungle for centuries.", s3:"The valley has <b>lain</b> untouched by industrial development.", colloc:"lie in • lie ahead • lie beneath" },
+  { v1:"light", v2:"lit / lighted", v3:"lit / lighted", ipa:["/laɪt/","/lɪt/","/lɪt/"], ipaUS:["/laɪt/","/lɪt/","/lɪt/"], pat:"ABB", dual:true, t1:false, en:"to ignite or provide illumination", fa:"روشن کردن", s1:"Street lamps automatically <b>light</b> up at sunset.", s2:"A single spark <b>lit</b> the dry grassland within seconds.", s3:"The historic monument is <b>lit</b> by energy-efficient LEDs.", colloc:"light up • shed light on" },
+  { v1:"lose", v2:"lost", v3:"lost", ipa:["/luːz/","/lɒst/","/lɒst/"], ipaUS:["/luz/","/lɔst/","/lɔst/"], pat:"ABB", t1:true, trap:"Spelling trap: 'lose' (verb, 1 'o') vs. 'loose' (adjective = not tight, 2 'o's).", en:"to cease to have or fail to win", fa:"از دست دادن، گم کردن، باختن", s1:"Traditional retailers continue to <b>lose</b> market share to e-commerce.", s2:"The print media sector <b>lost</b> half its advertising revenue.", s3:"Thousands of manufacturing jobs were <b>lost</b> due to automation.", colloc:"lose ground • lose momentum" },
+  { v1:"make", v2:"made", v3:"made", ipa:["/meɪk/","/meɪd/","/meɪd/"], ipaUS:["/meɪk/","/meɪd/","/meɪd/"], pat:"ABB", t1:true, en:"to produce, create, or cause", fa:"ساختن، تولید کردن، باعث شدن", s1:"Recycling plastics helps <b>make</b> manufacturing more sustainable.", s2:"Solar power <b>made</b> up 18% of total electricity generation.", s3:"Significant progress has been <b>made</b> in reducing infant mortality.", colloc:"make progress • make up (account for)" },
+  { v1:"mean", v2:"meant", v3:"meant", ipa:["/miːn/","/ment/","/ment/"], ipaUS:["/min/","/mɛnt/","/mɛnt/"], pat:"ABB", t1:false, en:"to signify, intend, or result in", fa:"معنی دادن، قصد داشتن", s1:"Higher life expectancy rates <b>mean</b> governments face rising pension costs.", s2:"The delay <b>meant</b> that construction finished six months behind schedule.", s3:"These regulations were <b>meant</b> to protect endangered marine species.", colloc:"by no means • mean well" },
+  { v1:"meet", v2:"met", v3:"met", ipa:["/miːt/","/met/","/met/"], ipaUS:["/mit/","/mɛt/","/mɛt/"], pat:"ABB", t1:false, en:"to encounter, gather, or satisfy a requirement", fa:"ملاقات کردن، برآورده کردن", s1:"Renewables alone cannot yet <b>meet</b> peak winter energy demand.", s2:"World leaders <b>met</b> in Paris to negotiate carbon reduction targets.", s3:"Strict safety standards must be <b>met</b> before export approval.", colloc:"meet demand • meet criteria" },
+  { v1:"pay", v2:"paid", v3:"paid", ipa:["/peɪ/","/peɪd/","/peɪd/"], ipaUS:["/peɪ/","/peɪd/","/peɪd/"], pat:"ABB", t1:true, en:"to give money in exchange for goods or work", fa:"پرداخت کردن", s1:"High-income earners <b>pay</b> a larger proportion of income tax.", s2:"Consumers <b>paid</b> an average of $1,200 annually for broadband.", s3:"Insufficient attention has been <b>paid</b> to preventive healthcare.", colloc:"pay attention to • pay off" },
+  { v1:"put", v2:"put", v3:"put", ipa:["/pʊt/","/pʊt/","/pʊt/"], ipaUS:["/pʊt/","/pʊt/","/pʊt/"], pat:"AAA", t1:true, en:"to place something in a particular position", fa:"گذاشتن، قرار دادن", s1:"Governments should <b>put</b> stricter limits on industrial emissions.", s2:"The pandemic <b>put</b> unprecedented strain on hospital systems.", s3:"The sorted glass bottles are <b>put</b> into a crushing machine.", colloc:"put pressure on • put forward" },
+  { v1:"read", v2:"read", v3:"read", ipa:["/riːd/","/red/","/red/"], ipaUS:["/rid/","/rɛd/","/rɛd/"], pat:"AAA", t1:true, trap:"Pronunciation shift: V1 is pronounced /riːd/ (like 'reed'), while V2 and V3 are spelled the same ('read') but pronounced /red/ (like 'red').", en:"to look at and understand written words", fa:"خواندن", s1:"Fewer teenagers <b>read</b> printed books for pleasure today.", s2:"Only 22% of men <b>read</b> a daily newspaper in 2015.", s3:"Digital articles are increasingly <b>read</b> on mobile devices.", colloc:"widely read • read between the lines" },
+  { v1:"ride", v2:"rode", v3:"ridden", ipa:["/raɪd/","/rəʊd/","/ˈrɪdən/"], ipaUS:["/raɪd/","/roʊd/","/ˈrɪdən/"], pat:"ABC", t1:true, en:"to travel on a bicycle, motorcycle, or horse", fa:"سواری کردن (دوچرخه و...)", s1:"More commuters choose to <b>ride</b> bicycles where cycle lanes exist.", s2:"Just 8% of residents <b>rode</b> a bike to work in 2005.", s3:"Electric scooters are widely <b>ridden</b> in European city centres.", colloc:"ride a bicycle • hitch a ride" },
+  { v1:"ring", v2:"rang", v3:"rung", ipa:["/rɪŋ/","/ræŋ/","/rʌŋ/"], ipaUS:["/rɪŋ/","/ræŋ/","/rʌŋ/"], pat:"ABC", t1:false, en:"to make a bell sound or call by phone", fa:"زنگ زدن", s1:"Alarms <b>ring</b> immediately if smoke is detected in the laboratory.", s2:"The church bells <b>rang</b> across the historic square at noon.", s3:"Customer support lines have <b>rung</b> nonstop since the outage.", colloc:"ring true • ring a bell" },
+  { v1:"rise", v2:"rose", v3:"risen", ipa:["/raɪz/","/rəʊz/","/ˈrɪzən/"], ipaUS:["/raɪz/","/roʊz/","/ˈrɪzən/"], pat:"ABC", t1:true, trap:"Essential Task 1 verb: 'rise – rose – risen' has NO object ('Prices rose'). For an object, use regular 'raise – raised – raised' ('They raised prices').", en:"to move upward or increase in number/level", fa:"بالا رفتن، افزایش یافتن", s1:"Global sea levels continue to <b>rise</b> as polar ice melts.", s2:"Internet penetration <b>rose</b> sharply from 20% to 85%.", s3:"Average property prices have <b>risen</b> beyond the reach of young buyers.", colloc:"rise sharply • rise steadily • give rise to" },
+  { v1:"run", v2:"ran", v3:"run", ipa:["/rʌn/","/ræn/","/rʌn/"], ipaUS:["/rʌn/","/ræn/","/rʌn/"], pat:"ABA", t1:true, en:"to move fast on foot or operate/manage", fa:"دویدن، اداره کردن، اجرا شدن", s1:"High-speed trains <b>run</b> every fifteen minutes between the capitals.", s2:"The research project <b>ran</b> for three consecutive years.", s3:"Most municipal buses are now <b>run</b> on compressed natural gas.", colloc:"run a business • in the long run" },
+  { v1:"say", v2:"said", v3:"said", ipa:["/seɪ/","/sed/","/sed/"], ipaUS:["/seɪ/","/sɛd/","/sɛd/"], pat:"ABB", t1:false, trap:"Pronunciation trap: V1 is /seɪ/, but V2/V3 'said' is pronounced /sed/ (short 'e', rhyming with 'bed').", en:"to speak words or express an opinion", fa:"گفتن", s1:"Critics <b>say</b> that standardized testing narrows the curriculum.", s2:"Nearly two-thirds of respondents <b>said</b> they preferred flexible hours.", s3:"It is often <b>said</b> that prevention is better than cure.", colloc:"needless to say • that is to say" },
+  { v1:"see", v2:"saw", v3:"seen", ipa:["/siː/","/sɔː/","/siːn/"], ipaUS:["/si/","/sɔ/","/sin/"], pat:"ABC", t1:true, en:"to perceive with the eyes or experience a trend", fa:"دیدن، شاهد بودن", s1:"Developing nations <b>see</b> rapid growth in mobile banking.", s2:"The year 2020 <b>saw</b> a dramatic drop in international air travel.", s3:"A steady upward trend can be <b>seen</b> across all age brackets.", colloc:"see a sharp increase • be seen as" },
+  { v1:"sell", v2:"sold", v3:"sold", ipa:["/sel/","/səʊld/","/səʊld/"], ipaUS:["/sɛl/","/soʊld/","/soʊld/"], pat:"ABB", t1:true, en:"to exchange goods or services for money", fa:"فروختن", s1:"Supermarkets increasingly <b>sell</b> locally sourced organic produce.", s2:"Electric carmakers <b>sold</b> a record number of vehicles last year.", s3:"The finished goods are packaged and <b>sold</b> to retail outlets.", colloc:"sell out • best-selling" },
+  { v1:"send", v2:"sent", v3:"sent", ipa:["/send/","/sent/","/sent/"], ipaUS:["/sɛnd/","/sɛnt/","/sɛnt/"], pat:"ABB", t1:true, en:"to cause something to go to a destination", fa:"فرستادن، ارسال کردن", s1:"Universities <b>send</b> acceptance letters electronically.", s2:"The agency <b>sent</b> questionnaires to five thousand households.", s3:"Filtered water is <b>sent</b> through pipelines to residential areas.", colloc:"send signals • send out" },
+  { v1:"set", v2:"set", v3:"set", ipa:["/set/","/set/","/set/"], ipaUS:["/sɛt/","/sɛt/","/sɛt/"], pat:"AAA", t1:false, en:"to put in place, establish, or fix", fa:"تنظیم کردن، تعیین کردن، قرار دادن", s1:"Governments must <b>set</b> ambitious targets for carbon neutrality.", s2:"The organization <b>set</b> strict guidelines for ethical AI use.", s3:"A baseline figure was <b>set</b> at the start of the experiment.", colloc:"set a target • set an example" },
+  { v1:"shake", v2:"shook", v3:"shaken", ipa:["/ʃeɪk/","/ʃʊk/","/ˈʃeɪkən/"], ipaUS:["/ʃeɪk/","/ʃʊk/","/ˈʃeɪkən/"], pat:"ABC", t1:false, en:"to move quickly back and forth or shock", fa:"تکان دادن، لرزیدن", s1:"Severe earthquakes can <b>shake</b> poorly reinforced buildings.", s2:"The financial crisis <b>shook</b> public confidence in banking institutions.", s3:"The harvested olives are mechanically <b>shaken</b> from the branches.", colloc:"shake confidence • shake up" },
+  { v1:"shine", v2:"shone", v3:"shone", ipa:["/ʃaɪn/","/ʃɒn/","/ʃɒn/"], ipaUS:["/ʃaɪn/","/ʃoʊn/","/ʃoʊn/"], pat:"ABB", t1:false, trap:"UK pronounces 'shone' /ʃɒn/, while US pronounces it /ʃoʊn/. (For polishing shoes, 'shined' is used).", en:"to emit or reflect bright light", fa:"درخشیدن، تابیدن", s1:"Solar panels generate maximum power when sunlight can <b>shine</b> directly.", s2:"The sun <b>shone</b> brightly throughout the outdoor festival.", s3:"Light is <b>shone</b> through the sample to measure water clarity.", colloc:"shine a light on • rain or shine" },
+  { v1:"shoot", v2:"shot", v3:"shot", ipa:["/ʃuːt/","/ʃɒt/","/ʃɒt/"], ipaUS:["/ʃut/","/ʃɑt/","/ʃɑt/"], pat:"ABB", t1:true, en:"to fire a weapon, film, or surge rapidly upward", fa:"شلیک کردن، فیلم‌برداری کردن، به سرعت بالا رفتن", s1:"Prices can <b>shoot</b> up unexpectedly during supply chain disruptions.", s2:"The documentary was <b>shot</b> entirely on location in Antarctica.", s3:"Shares in tech companies <b>shot</b> up by 40% in a single quarter.", colloc:"shoot up • shoot a film" },
+  { v1:"show", v2:"showed", v3:"shown", ipa:["/ʃəʊ/","/ʃəʊd/","/ʃəʊn/"], ipaUS:["/ʃoʊ/","/ʃoʊd/","/ʃoʊn/"], pat:"ABC", t1:true, en:"to display, demonstrate, or make visible", fa:"نشان دادن", s1:"The two bar charts <b>show</b> changes in household expenditure.", s2:"Survey results <b>showed</b> a clear preference for remote working.", s3:"As is <b>shown</b> in the diagram, water is heated in a solar collector.", colloc:"show a trend • clearly shown" },
+  { v1:"shrink", v2:"shrank / shrunk", v3:"shrunk", ipa:["/ʃrɪŋk/","/ʃræŋk/","/ʃrʌŋk/"], ipaUS:["/ʃrɪŋk/","/ʃræŋk/","/ʃrʌŋk/"], pat:"ABC", dual:true, t1:true, en:"to become smaller in size or amount", fa:"کوچک شدن، آب رفتن، کاهش یافتن", s1:"Arctic sea ice continues to <b>shrink</b> every summer.", s2:"The manufacturing workforce <b>shrank</b> from 30% to 12%.", s3:"Glaciers in the Alps have <b>shrunk</b> significantly since 1900.", colloc:"shrink dramatically • shrinking market" },
+  { v1:"shut", v2:"shut", v3:"shut", ipa:["/ʃʌt/","/ʃʌt/","/ʃʌt/"], ipaUS:["/ʃʌt/","/ʃʌt/","/ʃʌt/"], pat:"AAA", t1:false, en:"to close something", fa:"بستن", s1:"Many independent bookshops had to <b>shut</b> due to rising rents.", s2:"Authorities <b>shut</b> the highway following heavy snowfall.", s3:"Dozens of coal-fired power stations have been <b>shut</b> down.", colloc:"shut down • keep shut" },
+  { v1:"sing", v2:"sang", v3:"sung", ipa:["/sɪŋ/","/sæŋ/","/sʌŋ/"], ipaUS:["/sɪŋ/","/sæŋ/","/sʌŋ/"], pat:"ABC", t1:false, en:"to produce musical sounds with the voice", fa:"آواز خواندن", s1:"Migratory birds <b>sing</b> to establish territory in spring.", s2:"The choir <b>sang</b> traditional folk songs at the opening ceremony.", s3:"The national anthem is <b>sung</b> before international matches.", colloc:"sing praises" },
+  { v1:"sink", v2:"sank", v3:"sunk", ipa:["/sɪŋk/","/sæŋk/","/sʌŋk/"], ipaUS:["/sɪŋk/","/sæŋk/","/sʌŋk/"], pat:"ABC", t1:true, en:"to go down below the surface or drop to a lower level", fa:"غرق شدن، فرو رفتن، سقوط کردن", s1:"Low-lying coastal cities could <b>sink</b> beneath rising seas.", s2:"Consumer confidence <b>sank</b> to its lowest level in a decade.", s3:"Heavier sediment particles settle and are <b>sunk</b> to the bottom.", colloc:"sink to a low • sink into poverty" },
+  { v1:"sit", v2:"sat", v3:"sat", ipa:["/sɪt/","/sæt/","/sæt/"], ipaUS:["/sɪt/","/sæt/","/sæt/"], pat:"ABB", t1:false, en:"to rest on a chair or take an exam", fa:"نشستن، امتحان دادن", s1:"Office employees often <b>sit</b> at desks for eight hours a day.", s2:"Over three million candidates <b>sat</b> the IELTS test last year.", s3:"The committee has <b>sat</b> in session since early morning.", colloc:"sit an exam • sit idle" },
+  { v1:"sleep", v2:"slept", v3:"slept", ipa:["/sliːp/","/slept/","/slept/"], ipaUS:["/slip/","/slɛpt/","/slɛpt/"], pat:"ABB", t1:true, en:"to rest with eyes closed and mind inactive", fa:"خوابیدن", s1:"Teenagers need to <b>sleep</b> at least eight hours for optimal focus.", s2:"Participants who <b>slept</b> fewer than six hours performed worse.", s3:"Shift workers often have not <b>slept</b> adequately before driving.", colloc:"sleep deprivation • sleep soundly" },
+  { v1:"slide", v2:"slid", v3:"slid", ipa:["/slaɪd/","/slɪd/","/slɪd/"], ipaUS:["/slaɪd/","/slɪd/","/slɪd/"], pat:"ABB", t1:true, en:"to move smoothly over a surface or decline gradually", fa:"سر خوردن، لغزیدن، افت کردن", s1:"Currency values can <b>slide</b> rapidly during political uncertainty.", s2:"Sales of desktop computers <b>slid</b> after tablets entered the market.", s3:"The glass panels are <b>slid</b> into aluminum frames.", colloc:"slide downward • let things slide" },
+  { v1:"smell", v2:"smelt / smelled", v3:"smelt / smelled", ipa:["/smel/","/smelt/","/smelt/"], ipaUS:["/smɛl/","/smɛld/","/smɛld/"], pat:"ABB", dual:true, t1:false, en:"to perceive an odour with the nose", fa:"بو کردن، بو دادن", s1:"Freshly roasted coffee beans <b>smell</b> rich and aromatic.", s2:"Inspectors <b>smelt</b> gas leaking from the storage tank.", s3:"Chemical contaminants can rarely be seen or <b>smelled</b> in water.", colloc:"smell strongly" },
+  { v1:"speak", v2:"spoke", v3:"spoken", ipa:["/spiːk/","/spəʊk/","/ˈspəʊkən/"], ipaUS:["/spik/","/spoʊk/","/ˈspoʊkən/"], pat:"ABC", t1:false, en:"to talk or communicate in a language", fa:"صحبت کردن", s1:"Candidates should <b>speak</b> clearly and naturally in Part 1.", s2:"Over 40% of residents <b>spoke</b> more than one language at home.", s3:"English is widely <b>spoken</b> as a lingua franca in international business.", colloc:"widely spoken • speak fluently" },
+  { v1:"spell", v2:"spelt / spelled", v3:"spelt / spelled", ipa:["/spel/","/spelt/","/spelt/"], ipaUS:["/spɛl/","/spɛld/","/spɛld/"], pat:"ABB", dual:true, t1:false, en:"to write or name the letters of a word", fa:"املا نوشتن، هجی کردن", s1:"IELTS candidates must <b>spell</b> words accurately in the Listening test.", s2:"Many test-takers <b>spelt</b> 'accommodation' incorrectly.", s3:"Names are often <b>spelled</b> out letter by letter in Section 1.", colloc:"spell out • spell trouble" },
+  { v1:"spend", v2:"spent", v3:"spent", ipa:["/spend/","/spent/","/spent/"], ipaUS:["/spɛnd/","/spɛnt/","/spɛnt/"], pat:"ABB", t1:true, en:"to pay out money or pass time", fa:"خرج کردن، سپری کردن", s1:"Households in developing countries <b>spend</b> more on basic food.", s2:"France <b>spent</b> 11% of its GDP on healthcare in 2019.", s3:"Considerable time was <b>spent</b> calibrating the instruments.", colloc:"spend money on • time well spent" },
+  { v1:"spill", v2:"spilt / spilled", v3:"spilt / spilled", ipa:["/spɪl/","/spɪlt/","/spɪlt/"], ipaUS:["/spɪl/","/spɪld/","/spɪld/"], pat:"ABB", dual:true, t1:false, en:"to accidentally flow over the edge of a container", fa:"ریختن (مایعات)", s1:"Oil tankers occasionally <b>spill</b> crude oil into fragile ecosystems.", s2:"The damaged pipeline <b>spilt</b> thousands of litres of fuel.", s3:"Toxic chemicals had <b>spilled</b> into the river upstream.", colloc:"oil spill • spill over" },
+  { v1:"split", v2:"split", v3:"split", ipa:["/splɪt/","/splɪt/","/splɪt/"], ipaUS:["/splɪt/","/splɪt/","/splɪt/"], pat:"AAA", t1:true, en:"to divide into two or more parts", fa:"تقسیم کردن، شکافتن", s1:"The chart shows how funding is <b>split</b> across four departments.", s2:"Researchers <b>split</b> the volunteers into two equal control groups.", s3:"Collected waste is <b>split</b> into organic and recyclable streams.", colloc:"split evenly • split into" },
+  { v1:"spoil", v2:"spoilt / spoiled", v3:"spoilt / spoiled", ipa:["/spɔɪl/","/spɔɪlt/","/spɔɪlt/"], ipaUS:["/spɔɪl/","/spɔɪld/","/spɔɪld/"], pat:"ABB", dual:true, t1:false, en:"to ruin, decay, or harm the quality of something", fa:"خراب کردن، فاسد شدن", s1:"Uncontrolled tourism can <b>spoil</b> unspoilt natural landscapes.", s2:"Heavy rain <b>spoilt</b> the harvest across the northern region.", s3:"Fresh food is quickly <b>spoiled</b> without cold-chain logistics.", colloc:"spoil the view • spoilt for choice" },
+  { v1:"spread", v2:"spread", v3:"spread", ipa:["/spred/","/spred/","/spred/"], ipaUS:["/sprɛd/","/sprɛd/","/sprɛd/"], pat:"AAA", t1:true, en:"to extend over a larger area or affect more people", fa:"گسترش یافتن، پخش کردن", s1:"Social media allows misinformation to <b>spread</b> within minutes.", s2:"The infectious disease <b>spread</b> rapidly along major trade routes.", s3:"Liquid fertiliser is <b>spread</b> evenly across the agricultural fields.", colloc:"spread rapidly • widespread" },
+  { v1:"spring", v2:"sprang", v3:"sprung", ipa:["/sprɪŋ/","/spræŋ/","/sprʌŋ/"], ipaUS:["/sprɪŋ/","/spræŋ/","/sprʌŋ/"], pat:"ABC", t1:false, en:"to jump, appear suddenly, or originate", fa:"جهیدن، ناگهان ظاهر شدن", s1:"New tech startups continue to <b>spring</b> up around major universities.", s2:"Dozens of co-working spaces <b>sprang</b> up in the city centre.", s3:"Innovative solutions have <b>sprung</b> from interdisciplinary research.", colloc:"spring up • spring to mind" },
+  { v1:"stand", v2:"stood", v3:"stood", ipa:["/stænd/","/stʊd/","/stʊd/"], ipaUS:["/stænd/","/stʊd/","/stʊd/"], pat:"ABB", t1:true, en:"to be upright or remain at a specific figure", fa:"ایستادن، قرار داشتن (آمار)", s1:"Wind turbines <b>stand</b> over a hundred metres tall offshore.", s2:"In 2000, the literacy rate <b>stood</b> at exactly 78%.", s3:"The historic clock tower has <b>stood</b> in the square since 1890.", colloc:"stand at (a figure) • stand out", derived:"understand, withstand" },
+  { v1:"steal", v2:"stole", v3:"stolen", ipa:["/stiːl/","/stəʊl/","/ˈstəʊlən/"], ipaUS:["/stil/","/stoʊl/","/ˈstoʊlən/"], pat:"ABC", t1:false, en:"to take property without permission", fa:"دزدیدن، سرقت کردن", s1:"Cybercriminals attempt to <b>steal</b> personal banking credentials.", s2:"Hackers <b>stole</b> sensitive customer data from the server.", s3:"Thousands of bicycles are <b>stolen</b> annually in major cities.", colloc:"steal data • steal the spotlight" },
+  { v1:"stick", v2:"stuck", v3:"stuck", ipa:["/stɪk/","/stʌk/","/stʌk/"], ipaUS:["/stɪk/","/stʌk/","/stʌk/"], pat:"ABB", t1:false, en:"to attach, adhere, or remain committed to", fa:"چسباندن، پایبند ماندن", s1:"Successful language learners <b>stick</b> to a consistent daily routine.", s2:"Commuters were <b>stuck</b> in gridlock for over two hours.", s3:"Labels are <b>stuck</b> onto each bottle before shipping.", colloc:"stick to a plan • get stuck" },
+  { v1:"sting", v2:"stung", v3:"stung", ipa:["/stɪŋ/","/stʌŋ/","/stʌŋ/"], ipaUS:["/stɪŋ/","/stʌŋ/","/stʌŋ/"], pat:"ABB", t1:false, en:"to pierce with a sharp point or cause sharp pain", fa:"نیش زدن، سوزاندن", s1:"Honeybees rarely <b>sting</b> unless their hive is threatened.", s2:"A jellyfish <b>stung</b> the swimmer near the reef.", s3:"Several tourists were <b>stung</b> while walking barefoot on the beach.", colloc:"sting into action" },
+  { v1:"strike", v2:"struck", v3:"struck", ipa:["/straɪk/","/strʌk/","/strʌk/"], ipaUS:["/straɪk/","/strʌk/","/strʌk/"], pat:"ABB", t1:false, en:"to hit, occur suddenly, or stop work in protest", fa:"ضربه زدن، اعتصاب کردن، به ذهن خطور کردن", s1:"Transport workers occasionally <b>strike</b> over pay and conditions.", s2:"A powerful earthquake <b>struck</b> the coastal province at dawn.", s3:"A balance must be <b>struck</b> between economic growth and conservation.", colloc:"strike a balance • strike a deal" },
+  { v1:"swear", v2:"swore", v3:"sworn", ipa:["/sweə/","/swɔː/","/swɔːn/"], ipaUS:["/swɛr/","/swɔr/","/swɔrn/"], pat:"ABC", t1:false, en:"to make a solemn promise or use offensive language", fa:"قسم خوردن، سوگند یاد کردن", s1:"Witnesses must <b>swear</b> to tell the truth in court.", s2:"The newly elected officials <b>swore</b> to uphold environmental laws.", s3:"She was <b>sworn</b> in as prime minister last Tuesday.", colloc:"sworn in • swear by" },
+  { v1:"swell", v2:"swelled", v3:"swollen / swelled", ipa:["/swel/","/sweld/","/ˈswəʊlən/"], ipaUS:["/swɛl/","/swɛld/","/ˈswoʊlən/"], pat:"ABC", dual:true, t1:true, en:"to expand in size, volume, or number", fa:"متورم شدن، افزایش یافتن", s1:"Urban populations <b>swell</b> as migrants arrive from rural areas.", s2:"Student enrolments <b>swelled</b> by 35% after tuition fees were cut.", s3:"The river had <b>swollen</b> dangerously following heavy monsoon rains.", colloc:"swell in number • swollen river" },
+  { v1:"swim", v2:"swam", v3:"swum", ipa:["/swɪm/","/swæm/","/swʌm/"], ipaUS:["/swɪm/","/swæm/","/swʌm/"], pat:"ABC", t1:false, en:"to move through water using limbs", fa:"شنا کردن", s1:"Salmon <b>swim</b> upstream to spawn in freshwater rivers.", s2:"Over 25% of club members <b>swam</b> regularly for fitness.", s3:"Athletes have <b>swum</b> across the English Channel in under seven hours.", colloc:"swim upstream" },
+  { v1:"swing", v2:"swung", v3:"swung", ipa:["/swɪŋ/","/swʌŋ/","/swʌŋ/"], ipaUS:["/swɪŋ/","/swʌŋ/","/swʌŋ/"], pat:"ABB", t1:true, en:"to move back and forth or fluctuate", fa:"تاب خوردن، نوسان کردن", s1:"Public sentiment can <b>swing</b> rapidly before an election.", s2:"The pendulum of policy <b>swung</b> toward stricter regulation.", s3:"Temperatures have <b>swung</b> wildly between extremes this season.", colloc:"mood swings • swing toward" },
+  { v1:"take", v2:"took", v3:"taken", ipa:["/teɪk/","/tʊk/","/ˈteɪkən/"], ipaUS:["/teɪk/","/tʊk/","/ˈteɪkən/"], pat:"ABC", t1:true, en:"to grasp, carry, require, or perform", fa:"گرفتن، بردن، طول کشیدن", s1:"It can <b>take</b> several years for reforestation projects to mature.", s2:"The entire purification process <b>took</b> roughly forty-eight hours.", s3:"Urgent measures must be <b>taken</b> to curb plastic pollution.", colloc:"take measures • take into account", derived:"undertake, overtake, partake" },
+  { v1:"teach", v2:"taught", v3:"taught", ipa:["/tiːtʃ/","/tɔːt/","/tɔːt/"], ipaUS:["/titʃ/","/tɔt/","/tɔt/"], pat:"ABB", t1:false, en:"to instruct or help someone learn", fa:"آموزش دادن، تدریس کردن", s1:"Schools should <b>teach</b> financial literacy alongside core subjects.", s2:"Experienced instructors <b>taught</b> the intensive IELTS preparation course.", s3:"Critical thinking skills are rarely <b>taught</b> through rote memorization.", colloc:"teach a skill • well-taught" },
+  { v1:"tear", v2:"tore", v3:"torn", ipa:["/teə/","/tɔː/","/tɔːn/"], ipaUS:["/tɛr/","/tɔr/","/tɔrn/"], pat:"ABC", t1:false, trap:"Pronunciation note: As a verb (rip), 'tear' rhymes with 'bear' /teə/. As a noun (cry), 'tear' rhymes with 'ear' /tɪə/.", en:"to pull apart or rip forcefully", fa:"پاره کردن، پاره شدن", s1:"Strong gales can <b>tear</b> branches from mature trees.", s2:"The storm <b>tore</b> down power lines across the entire district.", s3:"Communities are often <b>torn</b> between economic development and conservation.", colloc:"tear down • torn between" },
+  { v1:"tell", v2:"told", v3:"told", ipa:["/tel/","/təʊld/","/təʊld/"], ipaUS:["/tɛl/","/toʊld/","/toʊld/"], pat:"ABB", t1:false, en:"to communicate information or instruct", fa:"گفتن، تعریف کردن", s1:"Statistics alone do not <b>tell</b> the full story of social inequality.", s2:"Respondents <b>told</b> interviewers that commuting stress affected health.", s3:"Candidates are <b>told</b> when to begin writing at the start of the test.", colloc:"tell the difference • all told" },
+  { v1:"think", v2:"thought", v3:"thought", ipa:["/θɪŋk/","/θɔːt/","/θɔːt/"], ipaUS:["/θɪŋk/","/θɔt/","/θɔt/"], pat:"ABB", t1:false, en:"to have an opinion or use the mind", fa:"فکر کردن، اندیشیدن", s1:"Many sociologists <b>think</b> that nuclear families are becoming smaller.", s2:"Early planners <b>thought</b> wider motorways would eliminate congestion.", s3:"Remote work is widely <b>thought</b> to boost employee retention.", colloc:"widely thought • think ahead" },
+  { v1:"throw", v2:"threw", v3:"thrown", ipa:["/θrəʊ/","/θruː/","/θrəʊn/"], ipaUS:["/θroʊ/","/θru/","/θroʊn/"], pat:"ABC", t1:true, en:"to propel through the air or discard", fa:"پرتاب کردن، دور انداختن", s1:"Consumers <b>throw</b> away millions of tonnes of edible food annually.", s2:"The volcanic eruption <b>threw</b> ash high into the stratosphere.", s3:"Unusable metal scraps are <b>thrown</b> back into the melting furnace.", colloc:"throw away • throw light on" },
+  { v1:"understand", v2:"understood", v3:"understood", ipa:["/ˌʌndəˈstænd/","/ˌʌndəˈstʊd/","/ˌʌndəˈstʊd/"], ipaUS:["/ˌʌndərˈstænd/","/ˌʌndərˈstʊd/","/ˌʌndərˈstʊd/"], pat:"ABB", t1:false, en:"to comprehend the meaning or nature of something", fa:"فهمیدن، درک کردن", s1:"Public campaigns help citizens <b>understand</b> the benefits of vaccination.", s2:"Few economists <b>understood</b> the systemic risks prior to the crash.", s3:"The long-term effects of microplastics are still poorly <b>understood</b>.", colloc:"poorly understood • mutually understood", derived:"stand, withstand" },
+  { v1:"wake", v2:"woke", v3:"woken", ipa:["/weɪk/","/wəʊk/","/ˈwəʊkən/"], ipaUS:["/weɪk/","/woʊk/","/ˈwoʊkən/"], pat:"ABC", t1:false, en:"to stop sleeping or rouse from sleep", fa:"بیدار شدن، بیدار کردن", s1:"Exposure to blue light makes it harder to <b>wake</b> refreshed.", s2:"Residents <b>woke</b> to find the streets covered in thick snow.", s3:"Patients should not be <b>woken</b> unnecessarily during recovery.", colloc:"wake up to • wake-up call" },
+  { v1:"wear", v2:"wore", v3:"worn", ipa:["/weə/","/wɔː/","/wɔːn/"], ipaUS:["/wɛr/","/wɔr/","/wɔrn/"], pat:"ABC", t1:false, en:"to have clothing on the body or erode through use", fa:"پوشیدن، فرسوده شدن", s1:"Laboratory technicians must <b>wear</b> protective goggles at all times.", s2:"Factory workers <b>wore</b> heavy protective gear during smelting.", s3:"The stone steps have been <b>worn</b> smooth by millions of footsteps.", colloc:"wear and tear • wear out" },
+  { v1:"weep", v2:"wept", v3:"wept", ipa:["/wiːp/","/wept/","/wept/"], ipaUS:["/wip/","/wɛpt/","/wɛpt/"], pat:"ABB", t1:false, en:"to shed tears", fa:"گریه کردن", s1:"People often <b>weep</b> out of relief as well as grief.", s2:"Relatives <b>wept</b> openly during the memorial service.", s3:"Many spectators had <b>wept</b> at the moving theatrical performance.", colloc:"weep bitterly" },
+  { v1:"win", v2:"won", v3:"won", ipa:["/wɪn/","/wʌn/","/wʌn/"], ipaUS:["/wɪn/","/wʌn/","/wʌn/"], pat:"ABB", t1:false, trap:"Pronunciation note: 'won' is pronounced /wʌn/ — identical to the number 'one'.", en:"to achieve victory or succeed in a competition", fa:"برنده شدن، پیروز شدن", s1:"Innovative designs help startups <b>win</b> international sustainability awards.", s2:"The architectural firm <b>won</b> the contract to redesign the harbour.", s3:"Several Nobel Prizes have been <b>won</b> for breakthroughs in genetics.", colloc:"win a contract • win support" },
+  { v1:"write", v2:"wrote", v3:"written", ipa:["/raɪt/","/rəʊt/","/ˈrɪtən/"], ipaUS:["/raɪt/","/roʊt/","/ˈrɪtən/"], pat:"ABC", t1:false, en:"to compose text or record in words", fa:"نوشتن", s1:"IELTS candidates must <b>write</b> at least 150 words for Task 1.", s2:"George Orwell <b>wrote</b> extensively about political language.", s3:"The report is <b>written</b> in a formal, objective academic register.", colloc:"written consent • write a report" }
+];
+
+const EXTRA_VERBS = [
+  { v1:"arise", v2:"arose", v3:"arisen", ipa:["/əˈraɪz/","/əˈrəʊz/","/əˈrɪzən/"], ipaUS:["/əˈraɪz/","/əˈroʊz/","/əˈrɪzən/"], pat:"ABC", t1:false, en:"to emerge or come into existence", fa:"به وجود آمدن، ناشی شدن", s1:"Complications may <b>arise</b> when urban infrastructure lags behind growth.", s2:"A major dispute <b>arose</b> over water rights between the regions.", s3:"New ethical dilemmas have <b>arisen</b> from genetic engineering.", colloc:"arise from • problems arise" },
+  { v1:"bear", v2:"bore", v3:"borne", ipa:["/beə/","/bɔː/","/bɔːn/"], ipaUS:["/bɛr/","/bɔr/","/bɔrn/"], pat:"ABC", t1:false, trap:"Spelling note: Use 'borne' for carrying/enduring ('borne the cost'); 'born' is only used for birth ('was born in 1995').", en:"to carry, endure, or support a burden", fa:"تحمل کردن، به دوش کشیدن", s1:"Taxpayers ultimately <b>bear</b> the cost of public infrastructure.", s2:"The coastal defences <b>bore</b> the brunt of the winter storm.", s3:"Heavy financial losses were <b>borne</b> by early investors.", colloc:"bear in mind • bear the brunt" },
+  { v1:"cling", v2:"clung", v3:"clung", ipa:["/klɪŋ/","/klʌŋ/","/klʌŋ/"], ipaUS:["/klɪŋ/","/klʌŋ/","/klʌŋ/"], pat:"ABB", t1:false, en:"to hold on tightly to something", fa:"چسبیدن، پا فشاری کردن", s1:"Some industries <b>cling</b> to outdated fossil-fuel subsidies.", s2:"Wet snow <b>clung</b> to overhead power cables.", s3:"Traditional communities have <b>clung</b> to their ancestral dialects.", colloc:"cling to tradition" },
+  { v1:"flee", v2:"fled", v3:"fled", ipa:["/fliː/","/fled/","/fled/"], ipaUS:["/fli/","/flɛd/","/flɛd/"], pat:"ABB", t1:false, en:"to run away quickly from danger", fa:"فرار کردن، گریختن", s1:"Millions of people <b>flee</b> regions affected by severe drought.", s2:"Residents <b>fled</b> the coastal zone ahead of the tsunami.", s3:"Thousands of families had <b>fled</b> the conflict zone.", colloc:"flee the country" },
+  { v1:"grind", v2:"ground", v3:"ground", ipa:["/ɡraɪnd/","/ɡraʊnd/","/ɡraʊnd/"], ipaUS:["/ɡraɪnd/","/ɡraʊnd/","/ɡraʊnd/"], pat:"ABB", t1:true, en:"to crush into very small particles or powder", fa:"آسیاب کردن، خرد کردن", s1:"Factories <b>grind</b> limestone into fine powder for cement.", s2:"The mill <b>ground</b> wheat using water-powered stones.", s3:"Roasted coffee beans are <b>ground</b> before packaging.", colloc:"grind to a halt • finely ground" },
+  { v1:"overcome", v2:"overcame", v3:"overcome", ipa:["/ˌəʊvəˈkʌm/","/ˌəʊvəˈkeɪm/","/ˌəʊvəˈkʌm/"], ipaUS:["/ˌoʊvərˈkʌm/","/ˌoʊvərˈkeɪm/","/ˌoʊvərˈkʌm/"], pat:"ABA", t1:false, en:"to successfully deal with a problem or obstacle", fa:"غلبه کردن، فائق آمدن", s1:"International cooperation is needed to <b>overcome</b> climate challenges.", s2:"Engineers <b>overcame</b> technical hurdles to build the undersea tunnel.", s3:"Many logistical barriers have been <b>overcome</b> through automation.", colloc:"overcome obstacles • overcome difficulties", derived:"come, become" },
+  { v1:"overtake", v2:"overtook", v3:"overtaken", ipa:["/ˌəʊvəˈteɪk/","/ˌəʊvəˈtʊk/","/ˌəʊvəˈteɪkən/"], ipaUS:["/ˌoʊvərˈteɪk/","/ˌoʊvərˈtʊk/","/ˌoʊvərˈteɪkən/"], pat:"ABC", t1:true, en:"to pass or become greater in number/amount", fa:"سبقت گرفتن، پیشی گرفتن", s1:"Solar energy is projected to <b>overtake</b> coal within ten years.", s2:"Online streaming <b>overtook</b> physical DVD sales in 2014.", s3:"China has <b>overtaken</b> several rivals in electric vehicle exports.", colloc:"overtake in numbers • rapidly overtake", derived:"take, undertake" },
+  { v1:"seek", v2:"sought", v3:"sought", ipa:["/siːk/","/sɔːt/","/sɔːt/"], ipaUS:["/sik/","/sɔt/","/sɔt/"], pat:"ABB", t1:false, en:"to attempt to find or obtain something", fa:"جستجو کردن، در پی چیزی بودن", s1:"Graduates increasingly <b>seek</b> employers with strong ethical values.", s2:"Local authorities <b>sought</b> expert advice on flood prevention.", s3:"Skilled engineers are highly <b>sought</b> after in green tech.", colloc:"seek employment • sought after" },
+  { v1:"sow", v2:"sowed", v3:"sown / sowed", ipa:["/səʊ/","/səʊd/","/səʊn/"], ipaUS:["/soʊ/","/soʊd/","/soʊn/"], pat:"ABC", dual:true, t1:true, en:"to plant seeds in the ground", fa:"بذر پاشیدن، کاشتن", s1:"Farmers <b>sow</b> winter wheat in late autumn.", s2:"Agriculturalists <b>sowed</b> drought-resistant crops across the valley.", s3:"Once the fields are ploughed, seeds are <b>sown</b> mechanically.", colloc:"sow seeds • sow doubt" },
+  { v1:"undergo", v2:"underwent", v3:"undergone", ipa:["/ˌʌndəˈɡəʊ/","/ˌʌndəˈwent/","/ˌʌndəˈɡɒn/"], ipaUS:["/ˌʌndərˈɡoʊ/","/ˌʌndərˈwɛnt/","/ˌʌndərˈɡɔn/"], pat:"ABC", t1:true, en:"to experience a process of change or treatment", fa:"دستخوش تغییر شدن، طی کردن فرآیند", s1:"The city centre will <b>undergo</b> major pedestrianization next year.", s2:"The coastline <b>underwent</b> dramatic erosion between 1990 and 2020.", s3:"Raw timber must have <b>undergone</b> kiln drying before export.", colloc:"undergo transformation • undergo testing", derived:"go" },
+  { v1:"undertake", v2:"undertook", v3:"undertaken", ipa:["/ˌʌndəˈteɪk/","/ˌʌndəˈtʊk/","/ˌʌndəˈteɪkən/"], ipaUS:["/ˌʌndərˈteɪk/","/ˌʌndərˈtʊk/","/ˌʌndərˈteɪkən/"], pat:"ABC", t1:false, en:"to commit to and begin a major task or study", fa:"عهده‌دار شدن، انجام دادن (تحقیق)", s1:"Universities <b>undertake</b> vital research into renewable storage.", s2:"A team of marine biologists <b>undertook</b> a five-year reef survey.", s3:"Comprehensive environmental assessments were <b>undertaken</b> prior to building.", colloc:"undertake research • undertake a project", derived:"take, overtake" },
+  { v1:"weave", v2:"wove", v3:"woven", ipa:["/wiːv/","/wəʊv/","/ˈwəʊvən/"], ipaUS:["/wiv/","/woʊv/","/ˈwoʊvən/"], pat:"ABC", t1:true, en:"to interlace threads to form fabric or baskets", fa:"بافتن", s1:"Artisans <b>weave</b> intricate carpets using natural wool dyes.", s2:"Local weavers <b>wove</b> silk textiles prized across the region.", s3:"Cleaned cotton fibres are spun into yarn and <b>woven</b> into cloth.", colloc:"woven fabric • tightly woven" },
+  { v1:"withdraw", v2:"withdrew", v3:"withdrawn", ipa:["/wɪðˈdrɔː/","/wɪðˈdruː/","/wɪðˈdrɔːn/"], ipaUS:["/wɪðˈdrɔ/","/wɪðˈdru/","/wɪðˈdrɔn/"], pat:"ABC", t1:false, en:"to remove, pull back, or take money out", fa:"عقب‌نشینی کردن، برداشت کردن", s1:"Investors tend to <b>withdraw</b> capital during periods of instability.", s2:"The company <b>withdrew</b> the defective product from stores.", s3:"Subsidies for coal mining have been gradually <b>withdrawn</b>.", colloc:"withdraw support • withdraw funds", derived:"draw" },
+  { v1:"withstand", v2:"withstood", v3:"withstood", ipa:["/wɪðˈstænd/","/wɪðˈstʊd/","/wɪðˈstʊd/"], ipaUS:["/wɪðˈstænd/","/wɪðˈstʊd/","/wɪðˈstʊd/"], pat:"ABB", t1:true, en:"to resist or remain undamaged by force", fa:"مقاومت کردن در برابر، تاب آوردن", s1:"Modern skyscrapers are engineered to <b>withstand</b> severe tremors.", s2:"The reinforced bridge <b>withstood</b> record floodwaters.", s3:"Treated timber has <b>withstood</b> decades of coastal humidity.", colloc:"withstand pressure • withstand extreme weather", derived:"stand, understand" }
+];
+
+const ALL_VERBS = (() => {
+  const map = new Map();
+  [...VERBS, ...EXTRA_VERBS].forEach(v => {
+    if (!map.has(v.v1)) map.set(v.v1, v);
+  });
+  return Array.from(map.values()).slice(0, 118);
+})();
+
+
+
+
+
+
+
+let cfg = {
+  accent: 'en-GB',
+  sfx: true,
+  student: '',
+  mode: 'type',
+  total: 15,
+  secondsLeft: 300,
+  timed: true
+};
+
+let run = {
+  questions: [],
+  idx: 0,
+  score: 0,
+  answered: false,
+  timerId: null,
+  history: []
+};
+
+document.addEventListener('contextmenu', e => {
+  if (document.body.classList.contains('quiz-active')) e.preventDefault();
+});
+document.addEventListener('keydown', e => {
+  if (!document.body.classList.contains('quiz-active')) return;
+  if (e.key === 'PrintScreen' || (e.ctrlKey && ['c','u','s','p'].includes(e.key.toLowerCase()))) {
+    e.preventDefault();
+  }
+});
+window.addEventListener('blur', () => {
+  if (document.body.classList.contains('quiz-active')) {
+    document.body.classList.add('privacy-blur');
+  }
+});
+window.addEventListener('focus', () => {
+  document.body.classList.remove('privacy-blur');
+});
+
+function playTone(freq, type = 'sine', dur = 0.12) {
+  if (!cfg.sfx) return;
+  try {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = type;
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.08, ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + dur);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start();
+    osc.stop(ctx.currentTime + dur);
+  } catch (e) {}
+}
+
+function speakForms(v) {
+  if (!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const f1 = v.v1;
+  const f2 = v.v1 === 'read' ? 'red' : v.v2.split('/')[0].trim();
+  const f3 = v.v1 === 'read' ? 'red' : v.v3.split('/')[0].trim();
+  const utter = new SpeechSynthesisUtterance(`${f1}. ${f2}. ${f3}.`);
+  utter.lang = cfg.accent;
+  utter.rate = 0.9;
+  const voices = window.speechSynthesis.getVoices();
+  const match = voices.find(vo => vo.lang.toLowerCase().startsWith(cfg.accent.toLowerCase()));
+  if (match) utter.voice = match;
+  window.speechSynthesis.speak(utter);
+}
+
+function speakBase(v1) {
+  if (!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const utter = new SpeechSynthesisUtterance(v1);
+  utter.lang = cfg.accent;
+  utter.rate = 0.9;
+  const voices = window.speechSynthesis.getVoices();
+  const match = voices.find(vo => vo.lang.toLowerCase().startsWith(cfg.accent.toLowerCase()));
+  if (match) utter.voice = match;
+  window.speechSynthesis.speak(utter);
+}
+
+function setAccent(acc) {
+  cfg.accent = acc;
+  document.getElementById('btn-uk').classList.toggle('active', acc === 'en-GB');
+  document.getElementById('btn-us').classList.toggle('active', acc === 'en-US');
+}
+
+function toggleTheme() {
+  const html = document.documentElement;
+  const next = html.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+  html.setAttribute('data-theme', next);
+  document.getElementById('theme-btn').textContent = next === 'light' ? '🌙' : '☀️';
+}
+
+function toggleSfx() {
+  cfg.sfx = !cfg.sfx;
+  document.getElementById('sfx-btn').textContent = cfg.sfx ? '🔊' : '🔇';
+}
+
+function pickChip(groupId, el) {
+  document.querySelectorAll(`#${groupId} .choice-chip`).forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+}
+
+function buildOptions(v) {
+  const correct = `${v.v2}  —  ${v.v3}`;
+  const set = new Set([correct]);
+  const f2 = v.v2.split('/')[0].trim();
+  const f3 = v.v3.split('/')[0].trim();
+  // Plausible distractors
+  set.add(`${f3}  —  ${f2}`);
+  set.add(`${v.v1}ed  —  ${v.v1}ed`);
+  while (set.size < 4) {
+    const r = ALL_VERBS[Math.floor(Math.random() * ALL_VERBS.length)];
+    set.add(`${r.v2}  —  ${r.v3}`);
+  }
+  return { correct, options: Array.from(set).slice(0, 4).sort(() => Math.random() - 0.5) };
+}
+
+function startQuiz() {
+  const nameInput = document.getElementById('student-name').value.trim();
+  if (!nameInput) {
+    alert('Please enter your full name first.');
+    document.getElementById('student-name').focus();
+    return;
+  }
+
+  cfg.student = nameInput;
+  cfg.mode = document.querySelector('#mode-chips .choice-chip.active').dataset.val;
+  cfg.total = parseInt(document.getElementById('q-count').value, 10);
+  const secs = parseInt(document.getElementById('q-timer').value, 10);
+  cfg.timed = secs > 0;
+  cfg.secondsLeft = secs;
+
+  const picked = [...ALL_VERBS].sort(() => Math.random() - 0.5).slice(0, cfg.total);
+  run = {
+    questions: picked.map(v => ({ verb: v, mc: buildOptions(v) })),
+    idx: 0,
+    score: 0,
+    answered: false,
+    timerId: null,
+    history: []
+  };
+
+  document.getElementById('screen-setup').classList.add('hidden');
+  document.getElementById('screen-result').classList.add('hidden');
+  document.getElementById('screen-quiz').classList.remove('hidden');
+  document.body.classList.add('quiz-active');
+  document.getElementById('hud-student').textContent = cfg.student;
+
+  if (cfg.timed) {
+    updateTimerDisplay();
+    run.timerId = setInterval(() => {
+      cfg.secondsLeft--;
+      updateTimerDisplay();
+      if (cfg.secondsLeft <= 0) {
+        clearInterval(run.timerId);
+        finishQuiz();
+      }
+    }, 1000);
+  } else {
+    document.getElementById('hud-timer').textContent = '⏱️ Untimed';
+  }
+
+  renderQuestion();
+}
+
+function updateTimerDisplay() {
+  const m = String(Math.floor(cfg.secondsLeft / 60)).padStart(2, '0');
+  const s = String(cfg.secondsLeft % 60).padStart(2, '0');
+  document.getElementById('hud-timer').textContent = `⏱️ ${m}:${s}`;
+}
+
+function renderQuestion() {
+  run.answered = false;
+  const item = run.questions[run.idx];
+  const v = item.verb;
+  document.getElementById('hud-qnum').textContent = `${run.idx + 1} / ${cfg.total}`;
+  document.getElementById('progress-fill').style.width = `${(run.idx / cfg.total) * 100}%`;
+  document.getElementById('feedback-mount').innerHTML = '';
+  document.getElementById('next-btn').classList.add('hidden');
+
+  const headerCard = `
+    <div class="verb-showcase">
+      <div class="v1-label">Base Form (Infinitive)</div>
+      <div class="v1-word">${v.v1}</div>
+      <button class="audio-pill" onclick="speakBase('${v.v1}')">🔊 Listen (${cfg.accent === 'en-GB' ? 'UK' : 'US'})</button>
+    </div>
+  `;
+
+  const mount = document.getElementById('question-mount');
+  if (cfg.mode === 'type') {
+    mount.innerHTML = headerCard + `
+      <div class="form-group">
+        <label class="form-label" for="in-v2">Past Simple (V2)</label>
+        <input type="text" id="in-v2" class="text-input" placeholder="Type Past Simple..." autocomplete="off" autocapitalize="none" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="in-v3">Past Participle (V3)</label>
+        <input type="text" id="in-v3" class="text-input" placeholder="Type Past Participle..." autocomplete="off" autocapitalize="none" onkeydown="if(event.key==='Enter')gradeTyped()" />
+      </div>
+      <button class="btn-primary" id="submit-btn" onclick="gradeTyped()">Check Answer</button>
+    `;
+    document.getElementById('in-v2').focus();
+  } else {
+    mount.innerHTML = headerCard + `
+      <div class="form-label" style="margin-bottom:8px;">Select Past Simple (V2) — Past Participle (V3):</div>
+      <div>
+        ${item.mc.options.map(opt => `<button class="opt-btn" onclick="gradeMC(this, '${opt.replace(/'/g,"&#39;")}')">${opt}</button>`).join('')}
+      </div>
+    `;
+  }
+}
+
+function matchesVariant(input, targetStr) {
+  const clean = input.trim().toLowerCase();
+  if (!clean) return false;
+  return targetStr.toLowerCase().split('/').map(s => s.trim()).includes(clean);
+}
+
+function recordOutcome(isCorrect, userAns) {
+  run.answered = true;
+  const v = run.questions[run.idx].verb;
+  const expected = `${v.v2} — ${v.v3}`;
+  if (isCorrect) {
+    run.score++;
+    playTone(680, 'sine', 0.14);
+  } else {
+    playTone(220, 'sawtooth', 0.16);
+  }
+  run.history.push({ v1: v.v1, correct: isCorrect, userAns: userAns || '(blank)', expected });
+  speakForms(v);
+
+  const fb = document.getElementById('feedback-mount');
+  fb.innerHTML = isCorrect
+    ? `<div class="fb-banner" style="background:var(--success-soft);color:var(--success);">✅ Correct! <strong>${v.v1} → ${v.v2} → ${v.v3}</strong></div>`
+    : `<div class="fb-banner" style="background:var(--primary-soft);color:var(--primary);">❌ Correct forms: <strong>${v.v1} → ${v.v2} → ${v.v3}</strong></div>`;
+
+  const nextBtn = document.getElementById('next-btn');
+  nextBtn.textContent = run.idx + 1 === cfg.total ? '🏁 View Final Score' : 'Next Verb ➡️';
+  nextBtn.classList.remove('hidden');
+}
+
+function gradeTyped() {
+  if (run.answered) return;
+  const v = run.questions[run.idx].verb;
+  const v2In = document.getElementById('in-v2').value;
+  const v3In = document.getElementById('in-v3').value;
+  document.getElementById('in-v2').disabled = true;
+  document.getElementById('in-v3').disabled = true;
+  document.getElementById('submit-btn').disabled = true;
+  const ok = matchesVariant(v2In, v.v2) && matchesVariant(v3In, v.v3);
+  recordOutcome(ok, `${v2In.trim() || '—'} — ${v3In.trim() || '—'}`);
+}
+
+function gradeMC(btn, chosen) {
+  if (run.answered) return;
+  const item = run.questions[run.idx];
+  const ok = chosen === item.mc.correct;
+  document.querySelectorAll('.opt-btn').forEach(b => {
+    b.disabled = true;
+    if (b.textContent === item.mc.correct) b.classList.add('correct');
+  });
+  if (!ok) btn.classList.add('wrong');
+  recordOutcome(ok, chosen);
+}
+
+function nextQuestion() {
+  if (run.idx + 1 < cfg.total) {
+    run.idx++;
+    renderQuestion();
+  } else {
+    finishQuiz();
+  }
+}
+
+function finishQuiz() {
+  clearInterval(run.timerId);
+  document.body.classList.remove('quiz-active', 'privacy-blur');
+  document.getElementById('screen-quiz').classList.add('hidden');
+  document.getElementById('screen-result').classList.remove('hidden');
+
+  const pct = Math.round((run.score / cfg.total) * 100);
+  const nowStr = new Date().toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' });
+  document.getElementById('res-name').textContent = cfg.student;
+  document.getElementById('res-score').textContent = `${run.score} / ${cfg.total}`;
+  document.getElementById('res-pct').textContent = `${pct}% Accuracy`;
+  document.getElementById('res-meta').textContent = `${cfg.mode === 'type' ? 'Written Forms' : 'Multiple Choice'} • ${nowStr}`;
+
+  document.getElementById('review-list').innerHTML = run.history.map((h, i) => `
+    <div class="review-item">
+      <strong>${i + 1}. ${h.v1}</strong> → ${h.correct
+        ? `<span style="color:var(--success);font-weight:700;">✅ ${h.expected}</span>`
+        : `<span style="color:var(--primary);text-decoration:line-through;">${h.userAns}</span> <strong style="color:var(--success);">✅ ${h.expected}</strong>`}
+    </div>
+  `).join('');
+}
+
+function shareOnTelegram() {
+  const pct = Math.round((run.score / cfg.total) * 100);
+  const missed = run.history.filter(h => !h.correct).map(h => `${h.v1} (${h.expected})`);
+  const report = [
+    `📝 Irregular Verbs Quiz (Past & Past Participle)`,
+    `👤 Student: ${cfg.student}`,
+    `✅ Score: ${run.score}/${cfg.total} (${pct}%)`,
+    missed.length ? `❌ Review: ${missed.join(', ')}` : `🌟 Perfect Score!`,
+    `Teacher Hassani-Nejad (@MohammadJavadH)`
+  ].join('\n');
+
+  if (navigator.clipboard) navigator.clipboard.writeText(report);
+  const pageUrl = window.location.href.startsWith('http') ? window.location.href : 'https://t.me/MohammadJavadH';
+  window.open(`https://t.me/share/url?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(report)}`, '_blank');
+}
+
+function resetQuiz() {
+  document.getElementById('screen-result').classList.add('hidden');
+  document.getElementById('screen-setup').classList.remove('hidden');
+}
+
+if ('speechSynthesis' in window) {
+  window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+}
+</script>
+</body>
+</html>
